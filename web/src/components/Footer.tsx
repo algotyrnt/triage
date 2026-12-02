@@ -164,8 +164,17 @@ export const Footer: React.FC = () => {
               className="text-slate-900 font-bold hover:underline"
             >
               Punjitha Bandara (algotyrnt)
-            </a>
-            . Licensed under Apache 2.0.
+            </a>{' '}
+            for{' '}
+            <a
+              href="https://ascentic.se/ailaunchpad/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-slate-900 font-semibold hover:underline"
+            >
+              AI Launch Pad by Ascentic
+            </a>{' '}
+            (Top 10 winner). No longer actively maintained. Licensed under Apache 2.0.
           </div>
         </div>
       </div>
