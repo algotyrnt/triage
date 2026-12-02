@@ -6,6 +6,10 @@
 [![CI Pipeline](https://github.com/algotyrnt/triage/actions/workflows/ci.yml/badge.svg)](https://github.com/algotyrnt/triage/actions/workflows/ci.yml)
 [![Codecov](https://codecov.io/gh/algotyrnt/triage/branch/main/graph/badge.svg)](https://codecov.io/gh/algotyrnt/triage)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+[![Status](https://img.shields.io/badge/status-unmaintained-64748b)](https://github.com/algotyrnt/triage)
+
+> [!NOTE]
+> **Project Status: Unmaintained** — Triage was originally built for [AI Launch Pad by Ascentic](https://ascentic.se/ailaunchpad/), where it won **Top 10**. This project is no longer actively developed or monitored, and is kept public as an open-source reference under the Apache License 2.0.
 
 Triage intercepts runtime panics in Go HTTP services with sub-0.02ms overhead. It isolates the crash site alongside cross-file AST context (struct definitions, referenced types, helper functions), analyzes the root cause with pluggable LLMs (Gemini, OpenAI, Claude, or local Ollama), and opens 1-click bugfix PRs — all from a single zero-dependency container.
 
@@ -106,7 +110,7 @@ make dev-dashboard # Start studio dashboard on :3000
 
 ## Community
 
-Triage is an open source project under the [Apache License 2.0](LICENSE).
+Triage is an open source project under the [Apache License 2.0](LICENSE). Issues and pull requests are not actively monitored; forks are welcome under the terms of the license.
 
 - **Contributing:** See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
 - **Support:** See [SUPPORT.md](SUPPORT.md) for questions and discussions.

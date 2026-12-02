@@ -1,8 +1,9 @@
 # Contributing to Triage
 
-Thank you for your interest in contributing to Triage. We welcome contributions of all kinds: bug reports, feature requests, documentation improvements, test coverage expansions, and code changes.
+> [!NOTE]
+> **Project Status: Unmaintained** — Triage is no longer actively maintained, and pull requests and issues are not actively reviewed. Anyone interested in continuing or adapting the project is welcome to fork it under the [Apache License 2.0](LICENSE).
 
-This document outlines the guidelines and best practices to help you get started quickly and ensure your contributions can be smoothly reviewed and merged.
+This document outlines the architecture, development commands, and coding standards kept for reference across the repository and forks.
 
 ---
 

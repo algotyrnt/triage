@@ -1,19 +1,21 @@
 # Security Policy
 
-The Triage team and community take the security and integrity of our software seriously. We appreciate the efforts of security researchers and engineers who discover vulnerabilities and help us protect our users and infrastructure.
+> [!NOTE]
+> **Project Status: Unmaintained** — Triage is no longer actively developed or monitored, and no versions receive active security updates or patches.
+
+The Triage project is kept public as an open-source reference. Please review the current support status below before reporting vulnerabilities.
 
 ---
 
 ## Supported Versions
 
-Only the latest minor release of the current major version receives security updates and vulnerability patches.
+Triage is unmaintained and no versions currently receive security updates or vulnerability patches.
 
-| Version | Supported   |
-| :------ | :---------- |
-| v0.2.x  | Supported   |
-| < v0.2  | Unsupported |
+| Version      | Supported   |
+| :----------- | :---------- |
+| All versions | Unsupported |
 
-We strongly encourage all production deployments to upgrade to the latest stable release promptly.
+Users running Triage in any environment should evaluate and maintain forks independently.
 
 ---
 
@@ -47,12 +49,7 @@ Please include:
 
 ## Response Timeline & SLA
 
-When you submit a vulnerability report:
-
-1. **Initial Acknowledgment:** You will receive an acknowledgment within **48 hours** confirming receipt of your report.
-2. **Triaging & Verification:** We will investigate and verify the vulnerability within **5 business days** and communicate our findings.
-3. **Patch Development:** We will work on a remediation patch in a private security fork or branch.
-4. **Coordinated Disclosure:** Once a fix is verified, a patched release will be published alongside a GitHub Security Advisory crediting the reporter (unless anonymity is requested).
+Because this project is no longer actively maintained or monitored, incoming vulnerability reports are not reviewed on a schedule, and no response SLA, investigation timeline, or security patches are guaranteed.
 
 ---
 
