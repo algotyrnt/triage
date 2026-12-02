@@ -5,6 +5,8 @@ description: Zero-overhead Go panic isolation, automated GitHub PRs/issues, and 
 
 Welcome to **triage**—the zero-overhead Go panic isolation tool, automated GitHub issue & bugfix PR engine, and AI diagnostic platform.
 
+> **Project Status: Unmaintained** — Triage was originally built for [AI Launch Pad by Ascentic](https://ascentic.se/ailaunchpad/), where it won **Top 10**. This project is no longer actively developed or monitored, and is kept available as an open-source reference under the Apache License 2.0.
+
 ```
 Go HTTP Server (your app)
         │  panic → defer/recover

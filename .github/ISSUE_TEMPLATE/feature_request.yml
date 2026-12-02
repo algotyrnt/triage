@@ -5,6 +5,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        **Note:** Triage is no longer actively maintained or monitored, and new issues may not receive a response.
+
         Thank you for suggesting an idea! Please explain how this will benefit the community and help us understand the problem.
 
   - type: textarea

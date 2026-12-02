@@ -1,6 +1,9 @@
 # Support Guidelines
 
-Need help with **Triage**? This document will help you find the right place to get answers quickly.
+> [!NOTE]
+> **Project Status: Unmaintained** — Triage was originally built for [AI Launch Pad by Ascentic](https://ascentic.se/ailaunchpad/), where it won **Top 10**, and is no longer actively maintained or monitored. Issues and discussions may not receive responses, while existing documentation remains available as a reference.
+
+Looking for information about **Triage**? This document points to existing documentation and community resources.
 
 ---
 

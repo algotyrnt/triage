@@ -16,6 +16,8 @@ import {
   ShieldCheck,
   Server,
   Tag,
+  Award,
+  Archive,
 } from 'lucide-react';
 import { useLatestRelease } from '@/components/useLatestRelease';
 
@@ -35,19 +37,31 @@ export const Hero: React.FC = () => {
       {/* Background ambient accents */}
       <div className="absolute top-8 left-1/2 -translate-x-1/2 w-3/4 h-64 bg-linear-to-r from-indigo-100/50 via-purple-50/40 to-cyan-100/50 blur-3xl -z-10 rounded-full pointer-events-none" />
 
-      {/* Pill Badge */}
-      <a
-        href={release.releaseUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-50 hover:bg-indigo-100/80 border border-indigo-200/80 text-indigo-700 font-mono text-xs font-semibold shadow-xs mb-6 transition-colors group"
-      >
-        <span className="bg-indigo-600 text-white text-[10px] px-2 py-0.5 rounded-full uppercase tracking-wider font-bold">
-          {release.version}
-        </span>
-        <span>Go Crash Isolation &amp; Multi-Provider AI Diagnostics</span>
-        <ArrowRight className="w-3 h-3 text-indigo-500 group-hover:translate-x-0.5 transition-transform" />
-      </a>
+      {/* Pill Badges */}
+      <div className="flex flex-wrap items-center justify-center gap-2 mb-6">
+        <a
+          href={release.releaseUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-50 hover:bg-indigo-100/80 border border-indigo-200/80 text-indigo-700 font-mono text-xs font-semibold shadow-xs transition-colors group"
+        >
+          <span className="bg-indigo-600 text-white text-[10px] px-2 py-0.5 rounded-full uppercase tracking-wider font-bold">
+            {release.version}
+          </span>
+          <span>Go Crash Isolation &amp; Multi-Provider AI Diagnostics</span>
+          <ArrowRight className="w-3 h-3 text-indigo-500 group-hover:translate-x-0.5 transition-transform" />
+        </a>
+
+        <a
+          href="https://ascentic.se/ailaunchpad/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-slate-100 hover:bg-slate-200/80 border border-slate-200 text-slate-700 font-mono text-xs font-semibold shadow-xs transition-colors"
+        >
+          <Award className="w-3.5 h-3.5 text-indigo-600 shrink-0" />
+          <span>Top 10 Winner — AI Launch Pad by Ascentic</span>
+        </a>
+      </div>
 
       {/* Main Headline */}
       <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.12] max-w-4xl mx-auto">
@@ -67,6 +81,17 @@ export const Hero: React.FC = () => {
         definitions, constructors, helpers), queries AI models for root causes, and opens automated
         bugfix Pull Requests with drop-in patches.
       </p>
+
+      {/* Unmaintained Status Notice */}
+      <div className="mt-5 flex justify-center">
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md bg-slate-100/90 border border-slate-200 text-slate-600 font-mono text-xs">
+          <Archive className="w-3.5 h-3.5 text-slate-500 shrink-0" />
+          <span>
+            Unmaintained Project — No longer actively developed or monitored. Available as-is under
+            Apache 2.0.
+          </span>
+        </div>
+      </div>
 
       {/* Primary Action Buttons */}
       <div className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">

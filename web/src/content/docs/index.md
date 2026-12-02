@@ -5,6 +5,8 @@ description: Welcome to the triage Go Panic Isolation & AI Diagnostics Documenta
 
 Welcome to the **triage** technical documentation.
 
+> **Project Status: Unmaintained** — Triage was originally built for [AI Launch Pad by Ascentic](https://ascentic.se/ailaunchpad/), where it won **Top 10**. This project is no longer actively developed or monitored, and is kept available as an open-source reference under the Apache License 2.0.
+
 ## Quick Navigation
 
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
