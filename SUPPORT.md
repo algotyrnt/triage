@@ -1,7 +1,7 @@
 # Support Guidelines
 
 > [!NOTE]
-> **Project Status: Unmaintained** — Triage is a research project originally built for a competition, and is no longer actively maintained or monitored. Issues and discussions may not receive responses, while existing documentation remains available as a reference.
+> **Project Status: Research Project (Unmaintained)** — Triage is an open-source research project provided as-is for research and educational purposes, and is no longer actively maintained or monitored. Issues and discussions may not receive responses, while existing documentation remains available as a reference.
 
 Looking for information about **Triage**? This document points to existing documentation and community resources.
 
@@ -9,9 +9,9 @@ Looking for information about **Triage**? This document points to existing docum
 
 ## 1. Documentation & Guides
 
-Before opening an issue, check our official documentation for answers to common questions, deployment architectures, and integration guides:
+Before opening an issue, check the documentation for answers to common questions, deployment architectures, and integration guides:
 
-- **Official Documentation**: [docs/README.md](docs/README.md)
+- **Documentation**: [docs/README.md](docs/README.md)
 - **5-Minute Quickstart**: [docs/quickstart.md](docs/quickstart.md)
 - **Go SDK Integration**: [docs/sdk.md](docs/sdk.md)
 - **Self-Hosting Guide**: [docs/self-hosting.md](docs/self-hosting.md)

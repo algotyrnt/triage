@@ -1,7 +1,7 @@
 # Security Policy
 
 > [!NOTE]
-> **Project Status: Unmaintained** — Triage is no longer actively developed or monitored, and no versions receive active security updates or patches.
+> **Project Status: Research Project (Unmaintained)** — Triage is an unmaintained open-source research project provided as-is for research and educational purposes. It is no longer actively developed or monitored, and no versions receive active security updates or patches.
 
 The Triage project is kept public as an open-source reference. Please review the current support status below before reporting vulnerabilities.
 

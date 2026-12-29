@@ -12,9 +12,9 @@ Follow this guide to spin up a local Triage instance and capture your first Go c
 
 ## 1. Start Triage
 
-### Option A: Run Official Docker Container (Preferred & Recommended)
+### Option A: Run Container Image
 
-Run the official single-container Triage image (which includes the server, embedded SQLite database, and React Studio Dashboard):
+Run the single-container Triage image (which includes the server, embedded SQLite database, and React Studio Dashboard):
 
 ```bash
 docker run -d \
@@ -51,7 +51,7 @@ Once configured, your project API key is displayed **once** — copy it immediat
 
 ## 3. Add Triage SDK to Your Go App
 
-Install the official Go SDK:
+Install the Go SDK:
 
 ```bash
 go get github.com/algotyrnt/triage/sdk/go

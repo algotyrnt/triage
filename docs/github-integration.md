@@ -1,6 +1,6 @@
 # GitHub App, Issue & PR Automation
 
-Triage connects to GitHub as an official GitHub App to fetch source code for on-demand AST parsing, automatically file triage issues with full stack traces, and open verified bugfix Pull Requests.
+Triage connects to GitHub as a GitHub App to fetch source code for on-demand AST parsing, automatically file triage issues with full stack traces, and open verified bugfix Pull Requests.
 
 ## Capabilities
 

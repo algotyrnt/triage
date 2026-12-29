@@ -3,7 +3,7 @@
 Welcome to **triage**—a zero-overhead Go panic isolation tool, automated GitHub issue & bugfix PR engine, and AI diagnostic platform.
 
 > [!NOTE]
-> **Project Status: Unmaintained** — Triage is a research project originally built for a competition. It is no longer actively developed or monitored, and is kept available as an open-source reference under the Apache License 2.0.
+> **Project Status: Research Project (Unmaintained)** — Triage is an open-source research project provided as-is for research and educational purposes. It is not intended for production use, is no longer actively developed or monitored, and is available under the Apache License 2.0.
 
 ```
 Go HTTP Server (your app)

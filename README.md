@@ -9,7 +9,7 @@
 [![Status](https://img.shields.io/badge/status-unmaintained-64748b)](https://github.com/algotyrnt/triage)
 
 > [!NOTE]
-> **Project Status: Unmaintained** — Triage is a research project originally built for a competition. It is no longer actively developed or monitored, and is kept public as an open-source reference under the Apache License 2.0.
+> **Project Status: Research Project (Unmaintained)** — Triage is an open-source research project provided as-is for research and educational purposes. It is not intended for production use, is no longer actively developed or monitored, and is available under the [Apache License 2.0](LICENSE).
 
 Triage intercepts runtime panics in Go HTTP services with sub-0.02ms overhead. It isolates the crash site alongside cross-file AST context (struct definitions, referenced types, helper functions), analyzes the root cause with pluggable LLMs (Gemini, OpenAI, Claude, or local Ollama), and opens 1-click bugfix PRs — all from a single zero-dependency container.
 

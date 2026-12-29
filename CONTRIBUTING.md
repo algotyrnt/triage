@@ -1,7 +1,7 @@
 # Contributing to Triage
 
 > [!NOTE]
-> **Project Status: Unmaintained** — Triage is no longer actively maintained, and pull requests and issues are not actively reviewed. Anyone interested in continuing or adapting the project is welcome to fork it under the [Apache License 2.0](LICENSE).
+> **Project Status: Research Project (Unmaintained)** — Triage is an unmaintained open-source research project, and pull requests and issues are not actively reviewed. Anyone interested in continuing or adapting the project is welcome to fork it under the [Apache License 2.0](LICENSE).
 
 This document outlines the architecture, development commands, and coding standards kept for reference across the repository and forks.
 
@@ -40,7 +40,7 @@ Triage is structured as a modular monorepo containing the engine, studio dashboa
 │   ├── internal/llm/   # Pluggable AI engine (Gemini, OpenAI, Claude, Ollama)
 │   └── internal/ui/    # Embedded Vite dashboard static bundle (go:embed)
 ├── dashboard/          # Vite + React 19 Studio Dashboard (TypeScript, Tailwind CSS)
-├── sdk/go/             # Official Go SDK panic recovery middleware (<0.02ms overhead)
+├── sdk/go/             # Go SDK panic recovery middleware (<0.02ms overhead)
 ├── docs/               # Technical documentation and guides (Markdown)
 └── test-services/      # Simulation microservices for local panic testing
 ```

@@ -10,7 +10,7 @@ When a Go runtime panic occurs (such as a `nil pointer dereference`, `nil map wr
 2. **Constructor & Initializer Gaps:** If a method `func (s *Service) Process()` panics on `s.cache.Set(...)`, the root cause is almost always an uninitialized field in `NewService()` in another file (`service.go` or `factory.go`).
 3. **Token Cost & Dilution of Full Files:** Ingesting 2,000-line source files wastes thousands of tokens per incident and dilutes the model's attention with unrelated business logic.
 
-Triage solves this by combining Go's official `go/parser` and `go/ast` packages to extract **the exact crashing function plus its selectively pruned package-level dependencies**, achieving over **90% token reduction** while delivering 100% semantic clarity.
+Triage solves this by combining Go's standard `go/parser` and `go/ast` packages to extract **the exact crashing function plus its selectively pruned package-level dependencies**, achieving over **90% token reduction** while delivering 100% semantic clarity.
 
 ---
 
