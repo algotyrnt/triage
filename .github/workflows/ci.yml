@@ -20,7 +20,6 @@ jobs:
     outputs:
       triage: ${{ steps.filter.outputs.triage }}
       sdk: ${{ steps.filter.outputs.sdk }}
-      web: ${{ steps.filter.outputs.web }}
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -44,10 +43,6 @@ jobs:
               - '.github/workflows/**'
               - '.golangci.yml'
               - 'codecov.yml'
-            web:
-              - 'web/**'
-              - 'Makefile'
-              - '.github/workflows/**'
 
   triage:
     name: triage
@@ -164,41 +159,9 @@ jobs:
       - name: Build Go SDK
         run: make build-sdk
 
-  web:
-    name: web
-    needs: changes
-    if: needs.changes.outputs.web == 'true'
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-
-      - name: Set up Bun
-        uses: oven-sh/setup-bun@v2
-        with:
-          bun-version: latest
-
-      - name: Cache Bun Dependencies
-        uses: actions/cache@v4
-        with:
-          path: ~/.bun/install/cache
-          key: ${{ runner.os }}-bun-web-${{ hashFiles('web/bun.lock*') }}
-          restore-keys: |
-            ${{ runner.os }}-bun-web-
-
-      - name: Install Web Dependencies
-        working-directory: web
-        run: bun install --frozen-lockfile
-
-      - name: Check Web Formatting
-        run: make lint-web
-
-      - name: Build Web Application
-        run: make build-web
-
   ci-gate:
     name: CI Checks Passed
-    needs: [changes, triage, sdk, web]
+    needs: [changes, triage, sdk]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -207,18 +170,16 @@ jobs:
           CHANGES_RESULT="${{ needs.changes.result }}"
           TRIAGE_RESULT="${{ needs.triage.result }}"
           SDK_RESULT="${{ needs.sdk.result }}"
-          WEB_RESULT="${{ needs.web.result }}"
 
           echo "========================================"
           echo "Job Evaluation Results:"
           echo "  - changes: $CHANGES_RESULT"
           echo "  - triage:  $TRIAGE_RESULT"
           echo "  - sdk:     $SDK_RESULT"
-          echo "  - web:     $WEB_RESULT"
           echo "========================================"
 
           FAILED=0
-          for RESULT in "$CHANGES_RESULT" "$TRIAGE_RESULT" "$SDK_RESULT" "$WEB_RESULT"; do
+          for RESULT in "$CHANGES_RESULT" "$TRIAGE_RESULT" "$SDK_RESULT"; do
             if [ "$RESULT" = "failure" ] || [ "$RESULT" = "cancelled" ]; then
               FAILED=1
             fi

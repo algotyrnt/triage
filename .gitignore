@@ -2,7 +2,6 @@
 bin/
 dist-bin/
 /dist/
-web/dist/
 dashboard/dist/
 engine/internal/ui/dist/*
 !engine/internal/ui/dist/.gitkeep
@@ -28,7 +27,6 @@ node_modules/
 *.log
 
 # Frameworks and tooling
-.astro/
 .turbo/
 *.tsbuildinfo
 
