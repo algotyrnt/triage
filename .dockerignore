@@ -1,5 +1,4 @@
 .git
-.github
 .vscode
 .idea
 .gemini
@@ -25,5 +24,4 @@ test-services
 Makefile
 .golangci.yml
 .mise.toml
-codecov.yml
 go.work*

@@ -144,7 +144,7 @@ make release-major
 make release VERSION=vX.Y.Z
 ```
 
-### 3. Release Pipeline Lifecycle
+### 3. Release Workflow
 
 ```
 Local `make release`
@@ -153,9 +153,7 @@ Local `make release`
   │  3. Creates tags `vX.Y.Z` and `sdk/go/vX.Y.Z`
   │  4. Pushes tags to GitHub
   ▼
-GitHub Actions (`release.yml`)
-  ├── Cross-compiles standalone binaries (Linux, macOS, Windows) & SHA256 checksums
-  ├── Builds & pushes multi-arch Docker image (ghcr.io/algotyrnt/triage)
-  ├── Warms Go module proxy cache (pkg.go.dev indexing)
-  └── Publishes GitHub Release with automated release notes and binary assets
+Local artifact builds (optional)
+  ├── `make package VERSION=vX.Y.Z` — Cross-compiles binaries (Linux, macOS, Windows) & SHA256 checksums
+  └── `make docker-build VERSION=vX.Y.Z` — Builds the single-container Docker image
 ```

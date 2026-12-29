@@ -172,7 +172,7 @@ release: check-git-branch check-git-clean check-version-var ## Execute full rele
 	@printf "$(COLOR_YELLOW)[3/3] Pushing tags to remote...$(COLOR_RESET)\n"
 	@$(MAKE) push-tags VERSION=$(VERSION)
 	@printf "\n$(COLOR_BOLD)$(COLOR_GREEN)Release $(VERSION) successfully published!$(COLOR_RESET)\n"
-	@printf "GitHub Actions release pipeline will now build containers, cross-compile binaries, and publish the GitHub Release.\n"
+	@printf "Run 'make package VERSION=$(VERSION)' or 'make docker-build VERSION=$(VERSION)' to build local artifacts.\n"
 
 .PHONY: release-patch
 release-patch: ## Bump patch version and trigger release (e.g. v0.1.0 -> v0.1.1)
