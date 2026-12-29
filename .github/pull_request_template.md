@@ -36,7 +36,6 @@
 ## Checklist
 
 - [ ] My code adheres to the project's coding style (`make lint` / `make format`)
-- [ ] I have read and followed the [Contributing Guidelines](CONTRIBUTING.md)
 - [ ] I have added appropriate documentation where necessary
 - [ ] My PR title follows the project commit message guidelines (e.g. `Add`, `Update`, `Refactor`, `Fix`)
 - [ ] If this is a breaking change, I have documented the migration path

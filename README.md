@@ -105,11 +105,3 @@ make test-race     # Run tests with race detector
 make dev-engine    # Start server on :8080
 make dev-dashboard # Start studio dashboard on :3000
 ```
-
-## Community
-
-Triage is an open source project under the [Apache License 2.0](LICENSE). Issues and pull requests are not actively monitored; forks are welcome under the terms of the license.
-
-- **Contributing:** See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
-- **Support:** See [SUPPORT.md](SUPPORT.md) for questions and discussions.
-- **Security:** See [SECURITY.md](SECURITY.md) to report vulnerabilities.
