@@ -35,16 +35,22 @@ flowchart LR
 
 ## Quickstart
 
-### 1. Run Triage Server
+### 1. Build and Run Triage Server
 
-Run the single-container image with embedded storage and studio dashboard:
+Clone the repository and build the standalone binary (with embedded storage and studio dashboard):
 
 ```bash
-docker run -d \
-  --name triage \
-  -p 8080:8080 \
-  -v triage_data:/data \
-  ghcr.io/algotyrnt/triage:latest
+git clone https://github.com/algotyrnt/triage.git
+cd triage
+make build
+./bin/triage
+```
+
+Or build and run locally with Docker:
+
+```bash
+make docker-build
+make run
 ```
 
 Open [http://localhost:8080](http://localhost:8080) to complete the setup wizard.
@@ -52,7 +58,7 @@ Open [http://localhost:8080](http://localhost:8080) to complete the setup wizard
 ### 2. Add Middleware to Your Go App
 
 ```bash
-go get github.com/algotyrnt/triage/sdk/go@latest
+go get github.com/algotyrnt/triage/sdk/go
 ```
 
 ```go

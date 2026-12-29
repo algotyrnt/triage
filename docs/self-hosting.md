@@ -4,14 +4,17 @@ Triage is designed for frictionless self-hosting. The entire platform runs as a 
 
 ## Deployment with Docker
 
-Run the multi-architecture single-container image published to GitHub Container Registry (`ghcr.io`):
+Build and run the single-container image locally from source:
 
 ```bash
+git clone https://github.com/algotyrnt/triage.git
+cd triage
+make docker-build
 docker run -d \
   --name triage \
   -p 8080:8080 \
   -v triage_data:/data \
-  ghcr.io/algotyrnt/triage:latest
+  triage:latest
 ```
 
 Open [http://localhost:8080](http://localhost:8080) to access your instance and complete the initial setup wizard.
@@ -29,7 +32,7 @@ docker run -d \
   --name triage \
   -p 8080:8080 \
   -v triage_data:/data \
-  ghcr.io/algotyrnt/triage:latest
+  triage:latest
 ```
 
 ---

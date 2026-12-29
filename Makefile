@@ -36,7 +36,7 @@ GOVULNCHECK     ?= govulncheck
 LDFLAGS         := -s -w -X main.version=$(VERSION) -X main.commit=$(COMMIT) -X main.date=$(BUILD_DATE)
 
 # Docker Image
-DOCKER_IMAGE    ?= ghcr.io/algotyrnt/triage
+DOCKER_IMAGE    ?= triage
 
 # Colors for terminal output
 COLOR_RESET   := \033[0m

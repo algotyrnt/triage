@@ -12,25 +12,28 @@ Follow this guide to spin up a local Triage instance and capture your first Go c
 
 ## 1. Start Triage
 
-### Option A: Run Container Image
-
-Run the single-container Triage image (which includes the server, embedded SQLite database, and React Studio Dashboard):
-
-```bash
-docker run -d \
-  --name triage \
-  -p 8080:8080 \
-  -v triage_data:/data \
-  ghcr.io/algotyrnt/triage:latest
-```
-
-### Option B: Build and Run Standalone Binary (Alternative)
+### Option A: Build and Run Standalone Binary
 
 ```bash
 git clone https://github.com/algotyrnt/triage.git
 cd triage
 make build
 ./bin/triage
+```
+
+### Option B: Build and Run Locally with Docker
+
+Build and run the single-container Triage image locally (includes the server, embedded SQLite database, and React Studio Dashboard):
+
+```bash
+git clone https://github.com/algotyrnt/triage.git
+cd triage
+make docker-build
+docker run -d \
+  --name triage \
+  -p 8080:8080 \
+  -v triage_data:/data \
+  triage:latest
 ```
 
 ---
