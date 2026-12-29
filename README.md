@@ -9,7 +9,7 @@
 [![Status](https://img.shields.io/badge/status-unmaintained-64748b)](https://github.com/algotyrnt/triage)
 
 > [!NOTE]
-> **Project Status: Unmaintained** — Triage was originally built for [AI Launch Pad by Ascentic](https://ascentic.se/ailaunchpad/), where it won **Top 10**. This project is no longer actively developed or monitored, and is kept public as an open-source reference under the Apache License 2.0.
+> **Project Status: Unmaintained** — Triage is a research project originally built for a competition. It is no longer actively developed or monitored, and is kept public as an open-source reference under the Apache License 2.0.
 
 Triage intercepts runtime panics in Go HTTP services with sub-0.02ms overhead. It isolates the crash site alongside cross-file AST context (struct definitions, referenced types, helper functions), analyzes the root cause with pluggable LLMs (Gemini, OpenAI, Claude, or local Ollama), and opens 1-click bugfix PRs — all from a single zero-dependency container.
 
@@ -96,7 +96,13 @@ func main() {
 
 ## Documentation
 
-Full documentation, architecture deep dives, and API specifications are available at [**triage.algotyrnt.com**](https://triage.algotyrnt.com).
+Full documentation, architecture deep dives, and API specifications are available in [`docs/`](docs/README.md):
+
+- [Overview & Concepts](docs/overview.md)
+- [5-Minute Quickstart](docs/quickstart.md)
+- [Go SDK Integration Guide](docs/sdk.md)
+- [Self-Hosting Guide](docs/self-hosting.md)
+- [Engine REST API Reference](docs/api-reference.md)
 
 ## Development
 

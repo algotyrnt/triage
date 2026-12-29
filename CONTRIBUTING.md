@@ -41,7 +41,7 @@ Triage is structured as a modular monorepo containing the engine, studio dashboa
 │   └── internal/ui/    # Embedded Vite dashboard static bundle (go:embed)
 ├── dashboard/          # Vite + React 19 Studio Dashboard (TypeScript, Tailwind CSS)
 ├── sdk/go/             # Official Go SDK panic recovery middleware (<0.02ms overhead)
-├── web/                # Starlight + Astro public documentation and marketing site
+├── docs/               # Technical documentation and guides (Markdown)
 └── test-services/      # Simulation microservices for local panic testing
 ```
 
@@ -52,7 +52,7 @@ Triage is structured as a modular monorepo containing the engine, studio dashboa
 Ensure you have the following installed on your machine:
 
 - **Go**: 1.26+ for Engine (Go 1.22+ supported for Go SDK)
-- **Bun**: latest (used for dashboard and documentation workflows)
+- **Bun**: latest (used for dashboard workflows)
 - **golangci-lint**: 1.64+ (install via `make tools` or your package manager)
 - **Docker**: Optional, for containerized local testing
 - **Make**: Standard POSIX make
@@ -113,14 +113,7 @@ make dev-dashboard
 ```
 Starts the React 19 dashboard on http://localhost:3000 with hot-module reloading. It automatically proxies API requests to http://localhost:8080.
 
-### 3. Running Documentation and Marketing Site (Astro)
-
-```bash
-make dev-web
-```
-Serves the Starlight documentation site on http://localhost:4321.
-
-### 4. Running Test Suites
+### 3. Running Test Suites
 
 ```bash
 # Run all unit tests
@@ -133,10 +126,10 @@ make test-race
 make test-coverage
 ```
 
-### 5. Running Linters and Formatters
+### 4. Running Linters and Formatters
 
 ```bash
-# Verify formatting across Go, Dashboard, and Web
+# Verify formatting across Go and Dashboard
 make lint
 
 # Automatically format all Go files (gofmt) and TypeScript/CSS (Prettier)
@@ -154,7 +147,7 @@ make format
 - **Error Handling**: Wrap errors with meaningful context (`fmt.Errorf("failed to parse ast: %w", err)`). Do not discard errors silently.
 - **Zero Allocations and Performance**: The `sdk/go` middleware runs in hot request paths. Keep client allocations minimal and avoid blocking HTTP handlers under any circumstance.
 
-### Frontend Code (dashboard/ and web/)
+### Frontend Code (dashboard/)
 
 - **TypeScript**: Use strict typing. Avoid `any` unless absolutely necessary with explanatory comments.
 - **Styling**: Use Tailwind CSS utility classes adhering to existing design tokens.
@@ -249,7 +242,7 @@ Triage follows Semantic Versioning 2.0.0 (vMAJOR.MINOR.PATCH).
 
 ## Getting Help
 
-- **Documentation**: [triage.algotyrnt.com](https://triage.algotyrnt.com)
+- **Documentation**: [docs/](docs/README.md)
 - **GitHub Discussions**: [github.com/algotyrnt/triage/discussions](https://github.com/algotyrnt/triage/discussions)
 - **Issue Tracker**: [github.com/algotyrnt/triage/issues](https://github.com/algotyrnt/triage/issues)
 - **Security Inquiries**: See [SECURITY.md](SECURITY.md)

@@ -28,7 +28,7 @@ body:
         - "Studio Dashboard (React / Vite UI)"
         - "Go SDK (github.com/algotyrnt/triage/sdk/go)"
         - "Docker Container"
-        - "Documentation / Web"
+        - "Documentation"
         - "CLI / Configuration"
         - "Other"
     validations:

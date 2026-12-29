@@ -21,7 +21,7 @@
 - [ ] `engine` (Core Go Server / AST Slicing / SQLite / LLM)
 - [ ] `dashboard` (Vite + React 19 Studio UI)
 - [ ] `sdk/go` (Go panic middleware & telemetry client)
-- [ ] `web` (Documentation & Landing Site)
+- [ ] `docs` (Technical Documentation)
 - [ ] `docker` (Dockerfile & Container deployment)
 - [ ] `ci` (GitHub Actions workflows)
 

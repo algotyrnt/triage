@@ -1,7 +1,7 @@
 # Support Guidelines
 
 > [!NOTE]
-> **Project Status: Unmaintained** — Triage was originally built for [AI Launch Pad by Ascentic](https://ascentic.se/ailaunchpad/), where it won **Top 10**, and is no longer actively maintained or monitored. Issues and discussions may not receive responses, while existing documentation remains available as a reference.
+> **Project Status: Unmaintained** — Triage is a research project originally built for a competition, and is no longer actively maintained or monitored. Issues and discussions may not receive responses, while existing documentation remains available as a reference.
 
 Looking for information about **Triage**? This document points to existing documentation and community resources.
 
@@ -11,11 +11,11 @@ Looking for information about **Triage**? This document points to existing docum
 
 Before opening an issue, check our official documentation for answers to common questions, deployment architectures, and integration guides:
 
-- **Official Documentation**: [triage.algotyrnt.com](https://triage.algotyrnt.com)
-- **5-Minute Quickstart**: [triage.algotyrnt.com/docs/quickstart](https://triage.algotyrnt.com/docs/quickstart)
-- **Go SDK Integration**: [triage.algotyrnt.com/docs/sdk](https://triage.algotyrnt.com/docs/sdk)
-- **Self-Hosting Guide**: [triage.algotyrnt.com/docs/self-hosting](https://triage.algotyrnt.com/docs/self-hosting)
-- **Troubleshooting & FAQ**: [triage.algotyrnt.com/docs/troubleshooting](https://triage.algotyrnt.com/docs/troubleshooting)
+- **Official Documentation**: [docs/README.md](docs/README.md)
+- **5-Minute Quickstart**: [docs/quickstart.md](docs/quickstart.md)
+- **Go SDK Integration**: [docs/sdk.md](docs/sdk.md)
+- **Self-Hosting Guide**: [docs/self-hosting.md](docs/self-hosting.md)
+- **Troubleshooting & FAQ**: [docs/troubleshooting.md](docs/troubleshooting.md)
 
 ---
 

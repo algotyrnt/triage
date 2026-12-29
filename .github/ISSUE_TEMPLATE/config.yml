@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Triage Documentation
-    url: https://triage.algotyrnt.com
+    url: https://github.com/algotyrnt/triage/tree/main/docs
     about: Read guides, architecture overviews, SDK docs, and troubleshooting tips.
   - name: Community Discussions and Q&A
     url: https://github.com/algotyrnt/triage/discussions

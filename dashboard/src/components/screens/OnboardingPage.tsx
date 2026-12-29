@@ -784,7 +784,7 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-1 text-[11px] text-slate-600 font-sans border-t border-slate-200/80">
                 <span>Middleware examples for net/http, Chi, Gin, Echo & Fiber.</span>
                 <a
-                  href="/docs/sdk"
+                  href="https://github.com/algotyrnt/triage/blob/main/docs/sdk.md"
                   target="_blank"
                   rel="noreferrer"
                   className="font-mono text-black font-semibold underline flex items-center gap-1 hover:text-indigo-600"
