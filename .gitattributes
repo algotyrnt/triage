@@ -2,6 +2,6 @@
 * text=auto eol=lf
 
 # GitHub Linguist Language Overrides
-# Treat Vite dashboard as vendored embedded assets and Astro web as documentation
+# Treat Vite dashboard as vendored embedded assets and docs as documentation
 dashboard/** linguist-vendored
-web/** linguist-documentation
+docs/** linguist-documentation

@@ -601,13 +601,17 @@ export default function App({ initialScreen = 'projects' }: { initialScreen?: Sc
 
             <div className="flex items-center space-x-4">
               <a
-                href="/docs/overview"
+                href="https://github.com/algotyrnt/triage/blob/main/docs/overview.md"
+                target="_blank"
+                rel="noreferrer"
                 className="text-slate-600 hover:text-slate-900 transition-colors"
               >
                 Documentation
               </a>
               <a
-                href="/docs/api-reference"
+                href="https://github.com/algotyrnt/triage/blob/main/docs/api-reference.md"
+                target="_blank"
+                rel="noreferrer"
                 className="text-slate-600 hover:text-slate-900 transition-colors"
               >
                 API Reference

@@ -3,7 +3,6 @@ dist
 dist-bin
 bin
 data
-.astro
 build
 out
 vendor

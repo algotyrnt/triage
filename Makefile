@@ -36,7 +36,7 @@ GOVULNCHECK     ?= govulncheck
 LDFLAGS         := -s -w -X main.version=$(VERSION) -X main.commit=$(COMMIT) -X main.date=$(BUILD_DATE)
 
 # Docker Image
-DOCKER_IMAGE    ?= ghcr.io/algotyrnt/triage
+DOCKER_IMAGE    ?= triage
 
 # Colors for terminal output
 COLOR_RESET   := \033[0m
@@ -172,7 +172,7 @@ release: check-git-branch check-git-clean check-version-var ## Execute full rele
 	@printf "$(COLOR_YELLOW)[3/3] Pushing tags to remote...$(COLOR_RESET)\n"
 	@$(MAKE) push-tags VERSION=$(VERSION)
 	@printf "\n$(COLOR_BOLD)$(COLOR_GREEN)Release $(VERSION) successfully published!$(COLOR_RESET)\n"
-	@printf "GitHub Actions release pipeline will now build containers, cross-compile binaries, and publish the GitHub Release.\n"
+	@printf "Run 'make package VERSION=$(VERSION)' or 'make docker-build VERSION=$(VERSION)' to build local artifacts.\n"
 
 .PHONY: release-patch
 release-patch: ## Bump patch version and trigger release (e.g. v0.1.0 -> v0.1.1)
@@ -238,7 +238,7 @@ test-coverage: ## Run tests with code coverage report
 	@printf "$(COLOR_GREEN)==> Coverage profiling complete!$(COLOR_RESET)\n"
 
 .PHONY: lint
-lint: lint-go lint-web lint-dashboard ## Run all code linters and formatting checks
+lint: lint-go lint-dashboard ## Run all code linters and formatting checks
 	@printf "$(COLOR_BOLD)$(COLOR_GREEN)==> Linting & formatting checks passed!$(COLOR_RESET)\n"
 
 .PHONY: lint-sec vulncheck
@@ -294,18 +294,13 @@ lint-sdk: ## Verify Go SDK formatting
 		exit 1; \
 	fi
 
-.PHONY: lint-web
-lint-web: ## Check Astro web formatting
-	@printf "$(COLOR_CYAN)==> Checking Web formatting...$(COLOR_RESET)\n"
-	@cd web && $(BUN) run format:check
-
 .PHONY: lint-dashboard
 lint-dashboard: ## Check Vite dashboard formatting
 	@printf "$(COLOR_CYAN)==> Checking Dashboard formatting...$(COLOR_RESET)\n"
 	@cd dashboard && $(BUN) run format:check
 
 .PHONY: format fmt
-format: format-go format-web format-dashboard ## Auto-format all Go, Web, and Dashboard code
+format: format-go format-dashboard ## Auto-format all Go and Dashboard code
 	@printf "$(COLOR_BOLD)$(COLOR_GREEN)==> All files formatted!$(COLOR_RESET)\n"
 
 fmt: format
@@ -314,11 +309,6 @@ fmt: format
 format-go: ## Auto-format Go code with gofmt
 	@printf "$(COLOR_CYAN)==> Formatting Go files...$(COLOR_RESET)\n"
 	@gofmt -w -s .
-
-.PHONY: format-web
-format-web: ## Auto-format Astro web code
-	@printf "$(COLOR_CYAN)==> Formatting Web files...$(COLOR_RESET)\n"
-	@cd web && $(BUN) run format
 
 .PHONY: format-dashboard
 format-dashboard: ## Auto-format Vite dashboard code
@@ -330,7 +320,7 @@ format-dashboard: ## Auto-format Vite dashboard code
 # ==============================================================================
 
 .PHONY: build
-build: build-dashboard build-triage build-sdk build-web ## Build all components
+build: build-dashboard build-triage build-sdk ## Build all components
 	@printf "$(COLOR_BOLD)$(COLOR_GREEN)==> All components built successfully!$(COLOR_RESET)\n"
 
 .PHONY: build-dashboard
@@ -351,11 +341,6 @@ build-engine: build-triage
 build-sdk: ## Build & verify Go SDK
 	@printf "$(COLOR_CYAN)==> Building Go SDK...$(COLOR_RESET)\n"
 	@cd sdk/go && $(GO) build ./...
-
-.PHONY: build-web
-build-web: ## Build Astro web documentation & landing page
-	@printf "$(COLOR_CYAN)==> Building Astro Web bundle ($(VERSION))...$(COLOR_RESET)\n"
-	@cd web && PUBLIC_TRIAGE_VERSION=$(VERSION) $(BUN) run build
 
 .PHONY: package
 package: build-dashboard ## Cross-compile release binaries for Linux, macOS, and Windows
@@ -427,7 +412,6 @@ install: ## Install all dependencies (Go modules & Bun packages)
 	@printf "$(COLOR_CYAN)==> Downloading Go modules and installing Bun packages...$(COLOR_RESET)\n"
 	@cd engine && $(GO) mod download
 	@cd sdk/go && $(GO) mod download
-	@cd web && $(BUN) install && $(BUN) x astro sync
 	@cd dashboard && $(BUN) install
 deps: install
 
@@ -448,11 +432,6 @@ dev-dashboard: ## Run Vite Dashboard in development mode (proxying API to :8080)
 	@printf "$(COLOR_CYAN)==> Starting Dashboard on :3000...$(COLOR_RESET)\n"
 	@cd dashboard && $(BUN) run dev
 
-.PHONY: dev-web
-dev-web: ## Run Astro Web & docs in development mode
-	@printf "$(COLOR_CYAN)==> Starting Astro Web on :4321...$(COLOR_RESET)\n"
-	@cd web && $(BUN) run dev
-
 # ==============================================================================
 # Utilities & Cleanup
 # ==============================================================================
@@ -462,6 +441,5 @@ clean: ## Clean binaries, coverage reports, tarballs, and build artifacts
 	@printf "$(COLOR_CYAN)==> Cleaning build outputs...$(COLOR_RESET)\n"
 	@rm -rf $(BIN_DIR) $(DIST_DIR)
 	@rm -rf coverage.out coverage.html coverage-engine.out coverage-sdk.out
-	@rm -rf web/dist
 	@find engine/internal/ui/dist -mindepth 1 ! -name .gitkeep -delete 2>/dev/null || true
 	@printf "$(COLOR_GREEN)Clean completed.$(COLOR_RESET)\n"

@@ -1,5 +1,4 @@
 .git
-.github
 .vscode
 .idea
 .gemini
@@ -15,8 +14,7 @@ data
 *.tar.gz
 *.zip
 coverage*
-.astro
-web
+docs
 sdk
 test-services
 *.md
@@ -26,5 +24,4 @@ test-services
 Makefile
 .golangci.yml
 .mise.toml
-codecov.yml
 go.work*
