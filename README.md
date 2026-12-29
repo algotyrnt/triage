@@ -1,13 +1,5 @@
 # triage
 
-[![Release](https://img.shields.io/github/v/release/algotyrnt/triage?include_prereleases&logo=github&color=6366f1)](https://github.com/algotyrnt/triage/releases)
-[![Go Reference](https://pkg.go.dev/badge/github.com/algotyrnt/triage/sdk/go.svg)](https://pkg.go.dev/github.com/algotyrnt/triage/sdk/go)
-[![Docker](https://img.shields.io/badge/docker-ghcr.io%2Falgotyrnt%2Ftriage-blue?logo=docker)](https://github.com/algotyrnt/triage/pkgs/container/triage)
-[![CI Pipeline](https://github.com/algotyrnt/triage/actions/workflows/ci.yml/badge.svg)](https://github.com/algotyrnt/triage/actions/workflows/ci.yml)
-[![Codecov](https://codecov.io/gh/algotyrnt/triage/branch/main/graph/badge.svg)](https://codecov.io/gh/algotyrnt/triage)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/status-unmaintained-64748b)](https://github.com/algotyrnt/triage)
-
 > [!NOTE]
 > **Project Status: Research Project (Unmaintained)** — Triage is an open-source research project provided as-is for research and educational purposes. It is not intended for production use, is no longer actively developed or monitored, and is available under the [Apache License 2.0](LICENSE).
 
